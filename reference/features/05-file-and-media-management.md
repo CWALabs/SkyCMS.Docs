@@ -162,7 +162,7 @@ SkyCMS abstracts file storage through a unified `StorageContext` layer, allowing
 
 ### In-Browser Image Editing
 
-Full Filerobot Image Editor integration (see [Content Editing & Authoring](01-content-editing-and-authoring.md#5-image-editor) for complete details):
+Full Filerobot Image Editor integration (see [Content Editing & Authoring](01-content-editing-and-authoring.md#4-image-editor) for complete details):
 
 - Crop, rotate, flip, resize
 - Brightness, contrast, saturation adjustments
