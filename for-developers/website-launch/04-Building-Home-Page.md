@@ -2342,7 +2342,7 @@ Test in multiple browsers to ensure consistent experience.
 | Layout broken | CSS compatibility | Check browser DevTools for errors |
 | Buttons not working | JavaScript error | Check console for errors |
 
-> **Tip:** Chrome DevTools can emulate other browsers' rendering engines, but always test in real browsers for final verification.
+> **Tip:** [Chrome DevTools Device Mode](https://developer.chrome.com/docs/devtools/device-mode/) approximates mobile viewport, input and performance conditions in Chrome. It does not switch to a different rendering engine. Test in the actual target browsers and on real devices for final verification.
 
 ---
 
@@ -2442,7 +2442,9 @@ After publishing:
 - [ ] Page status shows "Published"
 - [ ] Published date/time displayed
 - [ ] Page accessible at your URL (e.g., `yoursite.com/`)
-- [ ] Test in incognito/private window (ensures public can see it)
+- [ ] Test in an incognito/private window without an editor session; confirm the final URL, expected heading, and primary CTA rather than only a successful response.
+
+For an additional manual check from outside your local browser profile, open the intentionally public production URL in a separate remote desktop browser, for example [Cloudbrowser Browser Sandbox](https://cloudbrowser.tv/browser-sandbox). Its copy-link option carries the public destination and browser choice so another reviewer can open the same URL in their own session. Do not supply secret-bearing preview URLs or private content to a third-party browser. This is a public desktop smoke check, not a replacement for the browser and device compatibility matrix above.
 
 #### Draft vs. Published: What You Need to Know
 
